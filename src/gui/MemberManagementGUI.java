@@ -21,10 +21,6 @@ import java.util.stream.Collectors;
  * Dashboard-style Swing GUI for Member Management System.
  * - Back to Dashboard button added on every CRUD layout (Add, Update, Delete, View).
  * - MergeSort & Binary Search integration via SortingSearchingUtils.
- *
- * Place under: src/gui/MemberManagementGUI.java
- * Compile with: javac model/*.java gui/MemberManagementGUI.java
- * Run with: java gui.MemberManagementGUI
  */
 public class MemberManagementGUI extends JFrame {
     private static final String DEFAULT_CSV = "member_data.csv";
